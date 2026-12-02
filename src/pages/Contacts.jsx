@@ -26,7 +26,7 @@ const Contacts = () => {
   const handleOpen = () => setOpen(true);
   const handleClose = () => setOpen(false);
   return (
-    <div>
+    <div style={{ position: 'relative' }}>
       <Button
         sx={{ margin: '20px 0' }}
         variant="contained"
